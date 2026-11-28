@@ -224,6 +224,10 @@ main {
     background: var(--blue);
 }
 
+a {
+    color:maroon;
+}
+
 section {
     box-sizing: border-box;
     width: 25%;
